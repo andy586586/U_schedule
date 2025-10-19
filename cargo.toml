@@ -1,0 +1,8 @@
+[package]
+name = "u_schedule"
+version = "0.1.0"
+edition = "2025"
+
+[dependencies]
+# nix gives us access to low-level Unix syscalls & types (Pid, kill, signals)
+nix = "0.28"
